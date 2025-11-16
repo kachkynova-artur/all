@@ -1,0 +1,35 @@
+/* PORTFOLIO BLOCK */
+
+.portfolio_block {
+    background: black;
+    padding: 100px 0;
+}
+
+.portfolio_block h3 {
+    text-align: center;
+    color: var(--orange);
+    margin-bottom: 50px;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+.portfolio_item {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #111;
+    border: 2px solid var(--orange);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+
+.portfolio_item p {
+    font-size: 18px;
+}
+
+.portfolio_item strong {
+    color: var(--orange);
+}
